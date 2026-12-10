@@ -1,6 +1,3 @@
-# <div align="center">
-
-# &#x20; <img width="300" src="lab9\_git/images/cat.gif" alt="Мой котик">
-
-# </div>
-
+<div align="center">
+  <img width="300" src="lab9_git/images/cat.gif" alt="Мой котик">
+</div>
