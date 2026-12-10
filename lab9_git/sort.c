@@ -1,3 +1,5 @@
+#include <stdio.h>
+
 void sort(int a[], int n)
 {
     for (int i = 0; i < n - 1; i++)
@@ -12,5 +14,19 @@ void sort(int a[], int n)
             }
         }
     }
-} // Сортировка массива пузырьком
-// Функция сортирует числа по возрастанию
+}
+
+int main()
+{
+    int a[] = {4, 2, 0, 1};
+    int n = 5;
+
+    sort(a, n);
+
+    for (int i = 0; i < n; i++)
+    {
+        printf("%d ", a[i]);
+    }
+
+    return 0;
+}
